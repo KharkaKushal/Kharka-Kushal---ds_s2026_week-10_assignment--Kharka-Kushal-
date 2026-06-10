@@ -8,7 +8,6 @@ from src.challenges import (
     has_path,
 )
 
-
 HAUNTED_HOTEL = {
     "Lobby": ["Hallway", "Dining Room"],
     "Hallway": ["Lobby", "Library", "Stairs"],
@@ -119,6 +118,7 @@ def test_empty_graph_behavior():
 # Stretch tests. These are included so students who complete the stretch
 # can verify their function. If you do not want to grade the stretch function,
 # you may remove these tests before publishing.
+
 
 def test_count_reachable_areas_from_lobby_stretch():
     assert count_reachable_areas(HAUNTED_HOTEL, "Lobby") == 8
